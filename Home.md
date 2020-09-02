@@ -26,13 +26,13 @@ This summer I agreed to play a live set for [New York Modular Society](https://n
 
 This repo and wiki contain information so that you can make your own MCCV thing.
 
-* [Design](Design.md)
-* [Schematic](Schematic.md)
-* [Layout](Layout.md)
-* [Parts](Parts.md)
-* [Building](Building.md)
-* [Code](Code.md)
+* [Design](Design)
+* [Schematic](Schematic)
+* [Layout](Layout)
+* [Parts](Parts)
+* [Building](Building)
+* [Code](Code)
 
 ## Workshop
 
-In September of 2020, I'm leading virtual Workshop to make these. See the [Workshop](Workshop.md) page for details.
+In September of 2020, I'm leading virtual Workshop to make these. See the [Workshop](Workshop) page for details.

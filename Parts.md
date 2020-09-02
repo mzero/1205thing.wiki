@@ -22,12 +22,12 @@ These are by not strictly required - but having a small display can be very hand
 | 1 | diode | 1N4001 | D1 | for power polarity protection, any 400x should do |
 | 8 | resistor | 33kΩ | R1 ~ R8 | 1% would be nice |
 | 8 | resistor | 56kΩ | R9 ~ R16 | 1% would be nice |
-| 4 | resistor | 56Ω | R17 ~ R20 | 1% would be nice, for the PWM filter |
+| 4 | resistor | 56Ω | R17 ~ R20 | for the PWM filter |
 | 2 | op amp | LM324 | U1, U2 | quad opamps, single supply |
 
 You have some leeway on the component for the PWM filter - see the [[Design]] page.
 
-You may want a few extra 1kΩ resistors to put on the outputs. I didn't build them, and there's barely room for them on the board, but you might want them. 
+You may want 1kΩ resistors to put on the outputs, and/or 100pF caps for the op amp feedback. I didn't use them, and there's barely room for them on the board, but you might eventually want them.
 
 ## Other parts
 

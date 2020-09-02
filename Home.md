@@ -36,3 +36,16 @@ This repo and wiki contain information so that you can make your own MCCV thing.
 ## Workshop
 
 In September of 2020, I'm leading virtual Workshop to make these. See the [Workshop](Workshop) page for details.
+
+## Thanks
+
+I could not have made this thing with the generous help of these others:
+
+* [Thea Flowers](https://thea.codes/) for careful explanations and her open hardware designs at [Winterbloom](https://winterbloom.com/)
+* [Tom Whitwell](https://medium.com/@tomwhitwell) for numerous pointers and tips, and his open hardware designs at [Music Thing Modular](https://musicthing.co.uk/)
+* [denki oto](https://www.instagram.com/denki_oto/), [John Park](https://www.instagram.com/johnedgarpark/), [Tod Kurt](https://todbot.com/blog/), & CGrover for discussions, encouragement, and companionship on the (virtual) road
+
+Of the many on-line resources I used along the way, two stand out:
+
+* [Adafruit](https://www.adafruit.com/) - for not only making great parts to hack with, but having them all open source and open hardware, and putting the extra effort to host and foster an incredibly supportive, positive community of hackers.
+* [Mutable Instrument](https://mutable-instruments.net/) - for leading by example and showing that it is possible to produce beautifully designed electronic music instruments, and doing so with a long standing commitment to open source, open hardware, and community.

@@ -43,7 +43,7 @@ I could not have made this thing with the generous help of these others:
 
 * [Thea Flowers](https://thea.codes/) for careful explanations and her open hardware designs at [Winterbloom](https://winterbloom.com/)
 * [Tom Whitwell](https://medium.com/@tomwhitwell) for numerous pointers and tips, and his open hardware designs at [Music Thing Modular](https://musicthing.co.uk/)
-* [denki oto](https://www.instagram.com/denki_oto/), [John Park](https://www.instagram.com/johnedgarpark/), [Tod Kurt](https://todbot.com/blog/), & CGrover for discussions, encouragement, and companionship on the (virtual) road
+* [denki oto](https://www.instagram.com/denki_oto/), [John Park](https://www.instagram.com/johnedgarpark/), [Tod Kurt](https://todbot.com/blog/), & [CedarGrove](https://twitter.com/cedargrovemakr) for discussions, encouragement, and companionship on the (virtual) road
 
 Of the many on-line resources I used along the way, two stand out:
 

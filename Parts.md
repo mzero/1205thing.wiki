@@ -1,16 +1,15 @@
 ## Microcontroller
 
-* [Feather M4 Express](https://www.adafruit.com/product/3857)
-<br>-or-
-* [Feather M0 Express](https://www.adafruit.com/product/3403)
+| Qty | Device | Model | Notes |
+| :--: | :--: | :-- | :-- |
+| 1 | microcontroller | [Feather M4 Express](https://www.adafruit.com/product/3857) | |
+| -or- | microcontroller | [Feather M0 Express](https://www.adafruit.com/product/3403) | cheaper board with fewer resources, but plenty for this job |
+| 1 | display | [FeatherWing OLED Display - 128 x 64](https://www.adafruit.com/product/4650) | the new hotness |
+| -or- | display | [FeatherWing OLED Display - 128 x 32](https://www.adafruit.com/product/2900) | smaller display, but costs a little more, and might be more in stock! |
 
 In theory you can make adapt this build for any Feather sized microcontroller board, or really any other size board like an Arduino or Teensy. You need to make sure that the board and output for PWM signals, and that they can be run at a moderate fast (~100kHz) carrier frequency. I know the above two work, they are cheap, flexible, and can run CircuitPython.  If you use something else, you may need to adjust the code, and check with GPIO pins are going to work for this.
 
-* [FeatherWing OLED Display - 128 x 64](https://www.adafruit.com/product/4650)
-<br>-or-
-* [FeatherWing OLED Display - 128 x 32](https://www.adafruit.com/product/2900)
-
-These are by not strictly required - but having a small display can be very handy, and these two units also have three small buttons so you can interact with your code directly on your unit. Worth every penny if you ask me!
+The display is not strictly required - but having a small display can be very handy, and these two units also have three small buttons so you can interact with your code directly on your unit. Worth every penny if you ask me!
 
 
 ## Electronics

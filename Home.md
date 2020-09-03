@@ -48,4 +48,4 @@ I could not have made this thing with the generous help of these others:
 Of the many on-line resources I used along the way, two stand out:
 
 * [Adafruit](https://www.adafruit.com/) - for not only making great parts to hack with, but having them all open source and open hardware, and putting the extra effort to host and foster an incredibly supportive, positive community of hackers.
-* [Mutable Instrument](https://mutable-instruments.net/) - for leading by example and showing that it is possible to produce beautifully designed electronic music instruments, and doing so with a long standing commitment to open source, open hardware, and community.
+* [Mutable Instruments](https://mutable-instruments.net/) - for leading by example and showing that it is possible to produce beautifully designed electronic music instruments, and doing so with a long standing commitment to open source, open hardware, and community.

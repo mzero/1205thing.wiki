@@ -53,5 +53,19 @@ You may want 1kΩ resistors to put on the outputs, and/or 100pF caps for the op 
 | 1 | power connector | as appropriate for your system |
 | 1 | box | what ever you want to mount all this in |
 
+# BOMs
+
+I've pre-build some parts lists at popular sites. Because some of these parts come in and out of stock, you may need to order from two of them. Most of the "other" parts listed above can be substituted with other things that you may already have, or may prefer. Also, keep in mind that you can use other resistors than the ones I listed... see the notes above.
+
+### Adafruit
+
+Wishlist: http://www.adafruit.com/wishlists/509910
+
+Don't buy everything on that list - it includes multiple options for the several of the parts. Look through it and decided which buy. Adafruit stuff may be shown as out of stock, but in my experience, they restock frequently - often within the week.  For most of the electronic components, I included the "Parts Pal" box that will have the caps, diodes, and most of the resistors. It's full of other useful stuff, so I recommend it to seed your DIY collection at home.
+
+You will still need to order the 33kΩ, 56kΩ resistors, and the op amps at another site.
+
+
+
 
 

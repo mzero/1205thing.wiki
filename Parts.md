@@ -3,9 +3,9 @@
 | Qty | Device | Model | Notes |
 | :--: | :--: | :-- | :-- |
 | 1 | microcontroller | [Feather M4 Express](https://www.adafruit.com/product/3857) | |
-| -or- | microcontroller | [Feather M0 Express](https://www.adafruit.com/product/3403) | cheaper board with fewer resources, but plenty for this job |
+| _or_ | microcontroller | [Feather M0 Express](https://www.adafruit.com/product/3403) | cheaper board with fewer resources, but plenty for this job |
 | 1 | display | [FeatherWing OLED Display - 128 x 64](https://www.adafruit.com/product/4650) | the new hotness |
-| -or- | display | [FeatherWing OLED Display - 128 x 32](https://www.adafruit.com/product/2900) | smaller display, but costs a little more, and might be more in stock! |
+| _or_ | display | [FeatherWing OLED Display - 128 x 32](https://www.adafruit.com/product/2900) | smaller display, but costs a little more, and might be more in stock! |
 
 In theory you can make adapt this build for any Feather sized microcontroller board, or really any other size board like an Arduino or Teensy. You need to make sure that the board and output for PWM signals, and that they can be run at a moderate fast (~100kHz) carrier frequency. I know the above two work, they are cheap, flexible, and can run CircuitPython.  If you use something else, you may need to adjust the code, and check with GPIO pins are going to work for this.
 
@@ -19,12 +19,23 @@ The display is not strictly required - but having a small display can be very ha
 | 1 | capacitor | 10µF electrolytic | C1 | for power conditioning |
 | 4 | capacitor | 100nF ceramic | C2 ~ C5 | for the PWM filter |
 | 1 | diode | 1N4001 | D1 | for power polarity protection, any 400x should do |
-| 8 | resistor | 33kΩ | R1 ~ R8 | 1% would be nice |
-| 8 | resistor | 56kΩ | R9 ~ R16 | 1% would be nice |
-| 4 | resistor | 560Ω | R17 ~ R20 | for the PWM filter |
+| 8 | resistor | 33kΩ [1] | R1 ~ R8 | 1% would be nice |
+| 8 | resistor | 56kΩ [1] | R9 ~ R16 | 1% would be nice |
+| 4 | resistor | 560Ω [2] | R17 ~ R20 | for the PWM filter |
 | 2 | op amp | LM324 | U1, U2 | quad opamps, single supply |
 
-You have some leeway on the component for the PWM filter - see the [[Design]] page.
+You have some leeway on the resistors:
+
+*[1]:* These are in a ratio of 1 :: 1.7  You can use any resistors, 10kΩ or greater, so long as the ratio is between 0.5 and 1.9. The ratio will determine the maximum control voltage & trigger output:
+
+| Ratio | Maximum CV/Trig Output | Example |
+| :--: | :--: | :--: |
+| 1 :: 0.5 | 4.8V | 47kΩ & 22kΩ |
+| 1 :: 1 | 6.6V | 10kΩ & 10kΩ |
+| 1 :: 1.2 | 7.3V | 39kΩ & 47kΩ |
+| 1 :: 1.7 | 8.9V | 33kΩ & 56kΩ |
+
+*[2]:* The PWM filter just needs to be somewhere in the range of 2kHz to 5kHz. So, any resistor value between 330Ω and 750Ω will do.
 
 You may want 1kΩ resistors to put on the outputs, and/or 100pF caps for the op amp feedback. I didn't use them, and there's barely room for them on the board, but you might eventually want them.
 

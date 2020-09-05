@@ -45,23 +45,35 @@ You may want 1kΩ resistors to put on the outputs, and/or 100pF caps for the op 
 | :--: | :--: | :-- |
 | 1 | [FeatherWing Doubler](https://www.adafruit.com/product/2890) | tiny proto boards with sockets for the microcontroller and display. |
 | 1 | [Perma-Proto baord](https://www.adafruit.com/product/1609) | so you can solder up your build after you breadboard it. |
-| 4 | 5-pin connectors | I used a bunch of spare female pin headers to make the eight connectors |
+| 4 | 5-pin connectors | |
 | 4 | 4-pin connectors | |
-| 2 | 5-wire jumper cables | I used cable housings and pre-wired raw jumper wires to make the four needed cables |
+| 2 | 5-wire jumper cables | |
 | 2 | 4-wire jumper cables | |
 | 8 | jacks | banana jacks, 3.5mm mono jacks, or just long screws for alligator clips! |
+| - | wire | 22AWG solid core wire |
 | 1 | power connector | as appropriate for your system |
 | 1 | box | what ever you want to mount all this in |
 
+You need two 5-wire harnesses between the microprocessor board and the analog board, and you'll need two 4 wire harness from the analog board to your jacks. I use spare female pin headers that I bent at right angles, and used some spare wire housing and jumper pins I had. In the BOMs below I give parts for right angle pin headers, and female to female wires. Either works, and see what you have. You could also just solder plain wire between the boards and forego the connectors altogether.
+
 # BOMs
 
-I've pre-build some parts lists at popular sites. Because some of these parts come in and out of stock, you may need to order from two of them. Most of the "other" parts listed above can be substituted with other things that you may already have, or may prefer. Also, keep in mind that you can use other resistors than the ones I listed... see the notes above.
+* [BOM in CSV](https://github.com/mzero/1205thing/raw/master/hardware/bom.csv)
+* [BOM in Excel) (https://github.com/mzero/1205thing/raw/master/hardware/bom.xlsx)
 
-### Adafruit
+These have both Mouser and Digikey part numbers, and you can upload them to those sites to get a cart pre-filled out. Most of these parts are very generic and there are numerous alternatives. If something is out of stock, you can probably easily substitute with something else. See the notes about resistor values above, as well.
+
+The BOM has alternative in it, so don't just buy everything. In particular, choose what processor and display, choose what kind of jacks, and which cabling setup.
+
+Quantities are given as needed for the project. Always a good idea to buy more - mistakes happen, and for most of the parts a few extra dollars will save you from having to emergency order a 2nd time when you accidentally destroy a part.
+
+## Adafruit
 
 Wishlist: http://www.adafruit.com/wishlists/509910
 
-Don't buy everything on that list - it includes multiple options for the several of the parts. Look through it and decided which buy. Adafruit stuff may be shown as out of stock, but in my experience, they restock frequently - often within the week.  For most of the electronic components, I included the "Parts Pal" box that will have the caps, diodes, and most of the resistors. It's full of other useful stuff, so I recommend it to seed your DIY collection at home.
+Many of the items in this build come from Adafruit. Both Digikey and Mouser stock them, but don't always have everything.
+
+This wishlist has most of the things you need that Adafruit has.  For most of the electronic components, I included the "Parts Pal" box that will have the caps, diodes, and most of the resistors. It's full of other useful stuff, so I recommend it to seed your DIY collection at home.
 
 You will still need to order the 33kΩ, 56kΩ resistors, and the op amps at another site.
 

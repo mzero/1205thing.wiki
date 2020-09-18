@@ -44,6 +44,7 @@ You may want 1kΩ resistors to put on the outputs, and/or 100pF caps for the op 
 | Qty | Device | Notes |
 | :--: | :--: | :-- |
 | 1 | [FeatherWing Doubler](https://www.adafruit.com/product/2890) | tiny proto boards with sockets for the microcontroller and display. |
+| _or_ | [FeatherWing Tripler](https://www.adafruit.com/product/3417) | three board version if you are including the MIDI board. |
 | 1 | [Perma-Proto baord](https://www.adafruit.com/product/1609) | so you can solder up your build after you breadboard it. |
 | 4 | 5-pin connectors | |
 | 4 | 4-pin connectors | |
@@ -55,6 +56,12 @@ You may want 1kΩ resistors to put on the outputs, and/or 100pF caps for the op 
 | 1 | box | what ever you want to mount all this in |
 
 You need two 5-wire harnesses between the microprocessor board and the analog board, and you'll need two 4 wire harness from the analog board to your jacks. I use spare female pin headers that I bent at right angles, and used some spare wire housing and jumper pins I had. In the BOMs below I give parts for right angle pin headers, and female to female wires. Either works, and see what you have. You could also just solder plain wire between the boards and forego the connectors altogether.
+
+## Optional
+
+| Qty | Device | Notes |
+| :--: | :--: | :-- |
+| 1 | [MIDI FeatherWing](https://www.adafruit.com/product/4740) | add DIN MIDI in & out to the project! optional, but recommended |
 
 # BOMs
 
